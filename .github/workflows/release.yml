@@ -152,6 +152,7 @@ jobs:
             dist/${{ matrix.asset }}
             dist/${{ matrix.tarball }}
             dist/${{ matrix.tarball }}.sha256
+          retention-days: 7
 
   release:
     needs: build
